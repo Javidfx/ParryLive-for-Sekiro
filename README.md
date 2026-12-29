@@ -69,6 +69,8 @@ the supplied combined source directly with the same compiler and FXR filter.
 The launcher uses EvenTorset's FXR WS Reloader for live effects over localhost
 (port 24621). If missing or invalid, it downloads the dependency from
 https://github.com/EvenTorset/fxr-ws-reloader/releases/tag/v3.3.1
+and checks SHA-256 values for the archive and components. See work/Live2.cs.
+The reloader is not required for compilation. Development used OpenAI Codex.
 
 </details>
 
@@ -80,5 +82,3 @@ https://github.com/EvenTorset/fxr-ws-reloader/releases/tag/v3.3.1
 ## License
 
 This project is licensed under the MIT License.
-and checks SHA-256 values for the archive and components. See work/Live2.cs.
-The reloader is not required for compilation. Development used OpenAI Codex.
