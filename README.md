@@ -1,6 +1,10 @@
-# Parry Live
-
-An open-source tool for customizing parries, sparks and other combat effects in Sekiro: Shadows Die Twice.
+<p align="center">
+  <img src="./ParryLive-Brush.svg" width="350" alt="Parry Live">
+</p>
+<p align="center">
+  <img src="./By-Javidfx-Loop.svg" width="220" alt="By Javidfx">
+</p>
+**Parry Live** is an open-source tool for customizing parries, sparks and other combat effects in Sekiro: Shadows Die Twice.
 
 I've always wanted to change the iconic orange parry effect in Sekiro, but I could never find a mod that did exactly what I wanted. So I decided to make my own.
 
