@@ -1,6 +1,31 @@
-# Parry Live - Nexus Mods review
-Sekiro mod 3083, file 10441 | javidfx791
-https://www.nexusmods.com/sekiro/mods/3083
+# Parry Live
+
+An open-source tool for customizing parries, sparks and other combat effects in Sekiro: Shadows Die Twice.
+
+I've always wanted to change the iconic orange parry effect in Sekiro, but I could never find a mod that did exactly what I wanted. So I decided to make my own.
+
+What started as a simple recolor ended up becoming a launcher that lets you customize your parries, sparks and a few other combat effects without having to restart the game every time you want to try a different color.
+
+You can choose from the included presets or create your own combinations using the color wheel. Feel free to experiment and find something that matches your favorite outfit or weapon mod!
+
+## Features
+
+- Real-time color customization
+- Built-in color presets
+- Custom color wheel
+- Save and load your own presets
+- No game restart required
+
+## Download
+
+[Nexus Mods](https://www.nexusmods.com/sekiro/mods/3083)
+
+## Building from source
+
+<details>
+<summary>Click to expand build instructions</summary>
+
+
 
 ## Build on 64-bit Windows
 Use PowerShell 7.6 and .NET Framework 4.8 with the 64-bit Framework C# compiler.
@@ -38,5 +63,16 @@ the supplied combined source directly with the same compiler and FXR filter.
 The launcher uses EvenTorset's FXR WS Reloader for live effects over localhost
 (port 24621). If missing or invalid, it downloads the dependency from
 https://github.com/EvenTorset/fxr-ws-reloader/releases/tag/v3.3.1
+
+</details>
+
+## Credits
+
+- [EvenTorset](https://github.com/EvenTorset) — FXR WS Reloader
+- [Javidfx](https://github.com/Javidfx) — Parry Live
+
+## License
+
+This project is licensed under the MIT License.
 and checks SHA-256 values for the archive and components. See work/Live2.cs.
 The reloader is not required for compilation. Development used OpenAI Codex.
