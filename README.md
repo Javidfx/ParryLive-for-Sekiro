@@ -11,7 +11,9 @@ I've always wanted to change the iconic orange parry effect in Sekiro, but I cou
 What started as a simple recolor ended up becoming a launcher that lets you customize your parries, sparks and a few other combat effects without having to restart the game every time you want to try a different color.
 
 You can choose from the included presets or create your own combinations using the color wheel. Feel free to experiment and find something that matches your favorite outfit or weapon mod!
-
+<p align="center">
+  <img src="./portada_mod.jpg" width="100%" alt="Parry Live Showcase">
+</p>
 ## Features
 
 - Real-time color customization
