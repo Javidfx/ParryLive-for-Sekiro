@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./ParryLive-Brush.svg" width="350" alt="Parry Live">
+  <img src="./assets/ParryLive-Brush.svg" width="350" alt="Parry Live">
 </p>
 <p align="center">
-  <img src="./By-Javidfx-Loop.svg" width="220" alt="By Javidfx">
+  <img src="./assets/By-Javidfx-Loop.svg" width="220" alt="By Javidfx">
 </p>
 **Parry Live** is an open-source tool for customizing parries, sparks and other combat effects in Sekiro: Shadows Die Twice.
 
@@ -12,7 +12,7 @@ What started as a simple recolor ended up becoming a launcher that lets you cust
 
 You can choose from the included presets or create your own combinations using the color wheel. Feel free to experiment and find something that matches your favorite outfit or weapon mod!
 <p align="center">
-  <img src="./portada_mod.jpg" width="100%" alt="Parry Live Showcase">
+  <img src="./assets/portada_mod.jpg" width="100%" alt="Parry Live Showcase">
 </p>
 ## Features
 
